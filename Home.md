@@ -1,4 +1,4 @@
-# Ad-hoc language notes
+# Language design notes
 
 ## Comments
 
@@ -119,3 +119,9 @@ var q: *i32 = p + 1;
 
 ## Errors
 **TODO**
+
+# References
+- https://github.com/betaveros/noulith
+- rust syntax: https://learnxinyminutes.com/docs/rust/
+- https://craftinginterpreters.com/introduction.html
+- https://google.github.io/comprehensive-rust/std/box-recursive.html
